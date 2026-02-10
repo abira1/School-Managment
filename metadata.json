@@ -1,0 +1,9 @@
+
+{
+  "name": "Toiral School Management",
+  "description": "A premium, clean, and professional school management system for Bangladeshi schools featuring role-based dashboards for students, teachers, and admins, including an AI Tutor powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
